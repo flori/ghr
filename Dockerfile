@@ -1,4 +1,4 @@
-ARG RUBY=ruby:4.0.10-alpine3.24
+ARG RUBY=ruby:4.0.10-alpine3.25
 
 FROM ${RUBY} AS ghr-builder
 

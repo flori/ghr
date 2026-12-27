@@ -177,14 +177,15 @@ GEM
     fugit (1.14.0)
       et-orbi (~> 1.4)
       raabro (~> 1.4)
-    gem_hadar (2.28.1)
+    gem_hadar (3.0.3)
+      camel
+      const_conf (>= 0.11)
       erb
       fileutils
       infobar (~> 0.11)
       json (>= 2.0)
       mize
       net-http
-      ollama-ruby (~> 1.26)
       openssl (>= 3.3.1)
       rake
       term-ansicolor (~> 1.0)
@@ -302,17 +303,6 @@ GEM
       sawyer (~> 0.9)
     oj (3.17.8)
       bigdecimal (>= 3.0)
-    ollama-ruby (1.27.3)
-      excon (~> 1.0)
-      infobar (~> 0.15)
-      json (>= 2.0, < 4)
-      json-generic_object
-      kramdown-ansi (~> 0.0, >= 0.0.1)
-      nokogiri (~> 1.0)
-      ostruct (~> 0.0)
-      term-ansicolor (~> 1.11)
-      terminal-table (>= 3.0)
-      tins (~> 1.55)
     openssl (4.1.0)
     ostruct (0.6.3)
     parser (3.3.14.0)
@@ -530,7 +520,7 @@ DEPENDENCIES
   degu
   excon
   faraday-retry
-  gem_hadar (~> 2.2)
+  gem_hadar
   jira-ruby (~> 3.0)
   json-generic_object
   kramdown
@@ -607,7 +597,7 @@ CHECKSUMS
   figlet (1.1.0) sha256=8c78d4fc71329b82de3a74d8abf40533263f7bacbdab77763450b955116a168a
   fileutils (1.8.2) sha256=351a01fb4870db69bb9a8d8d5ab816680d859724b80eb026f31ddd48057e5a4a
   fugit (1.14.0) sha256=e311a9cc85a54bb67649df45060e721282a1e2c8ebad40e41874a3a7d576f37e
-  gem_hadar (2.28.1) sha256=27b05f63c07c584ecd82b475cdecae6e1ec27244d261ae19fe7ca0b553bacc0b
+  gem_hadar (3.0.3) sha256=1d472152621aec51f27acd8d451abe453ff49d2cf7de7e684af7a6e53f31641c
   globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
   hashdiff (2.0.1) sha256=3c87c4ab7991b7481de66616081821f4785246c49bc3e40e7aed014e041cf55d
   hashie (6.1.0) sha256=21977b474571c697bbefae8053f8346013bcbf4e777b33d8a725a7dd6732b86d
@@ -652,7 +642,6 @@ CHECKSUMS
   oauth-tty (1.0.13) sha256=71ad5f93ceea6fd21fe9a731dc02a4b892c5de9d77e0b303e81bd73f9daeb4a3
   octokit (10.0.0) sha256=82e99a539b7637b7e905e6d277bb0c1a4bed56735935cc33db6da7eae49a24e8
   oj (3.17.8) sha256=6a2d9b93ef289cba6abf8c33173c72920d8dac2799bd89f73c3539947a730306
-  ollama-ruby (1.27.3) sha256=7ddfc44020e6950ee5ecfb9834ea05942c3f1772c0d55599ad5a219497217415
   openssl (4.1.0) sha256=b5e2d34361ff57a5d8d66ca998da106c07810af57c95b840a470edd65bf2f207
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f

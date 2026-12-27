@@ -60,7 +60,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ]
   gem 'rspec-rails'
   gem 'rspec-collection_matchers'
-  gem 'gem_hadar', '~> 2.2', require: false
+  gem 'gem_hadar', require: false
   gem 'utils'
 end
 
